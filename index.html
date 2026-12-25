@@ -1,0 +1,291 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELITE THUMB STUDIO | Premium Thumbnail Design</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+ background:#090710;
+ color:white;
+ font-family:Arial,sans-serif;
+}
+header{
+ display:flex;justify-content:space-between;
+ align-items:center;padding:22px 7%;
+ background:#100c1d;
+ border-bottom:1px solid #34204f;
+ position:sticky;top:0;z-index:10;
+}
+.logo{font-size:22px;font-weight:900;color:#c084fc}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
+.hero{
+ text-align:center;padding:100px 20px 85px;
+ background:radial-gradient(ellipse at top,#402064,#090710 70%);
+}
+.hero h1{font-size:clamp(35px,7vw,65px);margin-bottom:15px}
+.hero h1 span{color:#c084fc}
+.hero p{color:#c5bbd4;line-height:1.7}
+.btn{
+ display:inline-block;background:#9b4dff;color:white;
+ padding:14px 25px;border-radius:9px;
+ text-decoration:none;font-weight:bold;margin-top:25px;
+ border:0;cursor:pointer;
+}
+section{padding:65px 7%}
+.heading{text-align:center;margin-bottom:35px}
+.heading h2{font-size:32px;margin-bottom:10px}
+.heading p{color:#aaa}
+.categories{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+ gap:15px;
+}
+.cat{
+ background:#171124;border:1px solid #392452;
+ border-radius:12px;padding:24px 10px;
+ text-align:center;font-weight:bold;
+}
+.cat span{display:block;font-size:30px;margin-bottom:12px}
+.gallery{
+ display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+ gap:20px;
+}
+.work{
+ background:#171124;border:1px solid #352344;
+ padding:12px;border-radius:12px;
+}
+.work img{
+ width:100%;aspect-ratio:16/9;object-fit:cover;
+ border-radius:8px;background:#251a32;
+}
+.work h3{font-size:16px;margin:12px 0 5px}
+.work p{font-size:13px;color:#aaa}
+.contact{
+ max-width:600px;margin:auto;
+ background:#171124;border:1px solid #392452;
+ padding:28px;border-radius:15px;
+}
+input,select,textarea{
+ width:100%;padding:14px;margin:9px 0;
+ background:#0d0915;color:white;
+ border:1px solid #48305f;border-radius:8px;
+}
+textarea{height:110px;resize:vertical}
+button{width:100%;font-size:16px}
+footer{
+ text-align:center;padding:30px;
+ background:#100c1d;color:#aaa;
+}
+@media(max-width:600px){
+ header{padding:18px 5%;flex-wrap:wrap;gap:15px}
+ nav a{margin-left:8px;font-size:12px}
+ section{padding:50px 5%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">ELITE THUMB STUDIO</div>
+ <nav>
+  <a href="#home">Home</a>
+  <a href="#categories">Categories</a>
+  <a href="#gallery">Samples</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<div class="hero" id="home">
+ <h1>ELITE <span>THUMB</span> STUDIO</h1>
+ <p>Your Vision, Our Creativity.<br>
+ Professional YouTube Thumbnail Designer</p>
+ <a class="btn" href="#gallery">VIEW MY WORK</a>
+ <br>
+ <a class="btn" href="#contact">CONTACT NOW</a>
+</div>
+
+<section id="categories">
+ <div class="heading">
+  <h2>OUR CATEGORIES</h2>
+  <p>Choose your thumbnail category</p>
+ </div>
+
+ <div class="categories">
+  <div class="cat"><span>🎮</span>Gaming</div>
+  <div class="cat"><span>🎥</span>Vlog</div>
+  <div class="cat"><span>📱</span>Shorts Video</div>
+  <div class="cat"><span>🔴</span>Live Stream</div>
+  <div class="cat"><span>👻</span>Horror</div>
+  <div class="cat"><span>🎬</span>Entertainment</div>
+ </div>
+</section>
+
+<section id="gallery">
+ <div class="heading">
+  <h2>MY THUMBNAIL SAMPLES</h2>
+  <p>Some of my creative designs</p>
+ </div>
+
+ <div class="gallery">
+
+  <!-- APNI IMAGE KA NAAM YAHAN LIKHO -->
+  <div class="work">
+   <img src="images/gaming.jpg" alt="Gaming Thumbnail">
+   <h3>Gaming Thumbnail</h3>
+   <p>Gaming Design</p>
+  </div>
+
+  <div class="work">
+   <img src="images/vlog.jpg" alt="Vlog Thumbnail">
+   <h3>Vlog Thumbnail</h3>
+   <p>Vlog Design</p>
+  </div>
+
+  <div class="work">
+   <img src="images/horror.jpg" alt="Horror Thumbnail">
+   <h3>Horror Thumbnail</h3>
+   <p>Horror Design</p>
+  </div>
+
+  <div class="work">
+   <img src="images/shorts.jpg" alt="Shorts Thumbnail">
+   <h3>Shorts Thumbnail</h3>
+   <p>Shorts Design</p>
+  </div>
+
+ </div>
+</section>
+
+<section id="contact">
+ <div class="heading">
+  <h2>LET'S WORK TOGETHER</h2>
+  <p>Tell me about your thumbnail requirements</p>
+ </div>
+
+ <div class="contact">
+  <form id="orderForm">
+
+   <input id="name" type="text"
+   placeholder="Your Name" required>
+
+   <input id="email" type="email"
+   placeholder="Your Email (Optional)">
+
+   <select id="category" required>
+    <option value="">Select Category</option>
+    <option>Gaming</option>
+    <option>Vlog</option>
+    <option>Shorts Video</option>
+    <option>Live Stream</option>
+    <option>Horror Video</option>
+    <option>Entertainment</option>
+    <option>Other</option>
+   </select>
+
+   <input id="videoTitle" type="text"
+   placeholder="Video Title">
+
+   <textarea id="details"
+   placeholder="Explain your thumbnail requirements..."
+   required></textarea>
+
+   <button class="btn" type="submit">
+    CONTACT ON WHATSAPP
+   </button>
+
+  </form>
+ </div>
+</section>
+
+<footer>
+ <h3>ELITE THUMB STUDIO</h3>
+ <p>Your Vision, Our Creativity.</p>
+ <p>WhatsApp: +91 8006954669</p>
+ <p>© 2026 Elite Thumb Studio. All Rights Reserved.</p>
+</footer>
+
+<script>
+document.getElementById("orderForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const name=document.getElementById("name").value;
+ const email=document.getElementById("email").value;
+ const category=document.getElementById("category").value;
+ const title=document.getElementById("videoTitle").value;
+ const details=document.getElementById("details").value;
+
+ const message=
+ `Hello Elite Thumb Studio!
+
+ I want a thumbnail designed.
+
+ Name: ${name}
+ Email: ${email || "Not provided"}
+ Category: ${category}
+ Video Title: ${title || "Not provided"}
+ Requirements: ${details}
+
+ Please share your 3-4 thumbnail samples and pricing.`;
+
+ const url="https://wa.me/918006954669?text="+encodeURIComponent(message);
+
+ window.open(url,"_blank");
+});
+</script>
+<section id="gallery">
+<style>
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;
+}
+.work{
+ background:#171124;
+ border:1px solid #573477;
+ border-radius:14px;
+ overflow:hidden;
+}
+.work img{
+ width:100%;
+ aspect-ratio:16/9;
+ object-fit:cover;
+ display:block;
+}
+.work h3{padding:12px;color:white}
+</style>
+
+<h2 style="text-align:center;color:#c084fc;margin:30px">
+MY PREMIUM THUMBNAILS
+</h2>
+
+<div class="gallery">
+
+<div class="work">
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900" alt="Gaming">
+<h3>🎮 Gaming Thumbnail</h3>
+</div>
+
+<div class="work">
+<img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=900" alt="Vlog">
+<h3>🎥 Vlog Thumbnail</h3>
+</div>
+
+<div class="work">
+<img src="https://images.unsplash.com/photo-1509248961158-e54f6934749c?w=900" alt="Horror">
+<h3>👻 Horror Thumbnail</h3>
+</div>
+
+<div class="work">
+<img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=900" alt="Video">
+<h3>📱 Shorts Thumbnail</h3>
+</div>
+
+</div>
+</section>
+</body>
+</html>
